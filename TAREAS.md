@@ -2,7 +2,7 @@
 
 | ID | Rama | Tarea | Responsable | Usuario GitHub | Revisor | Estado | Enlace al PR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T01 | organizacion/asignaciones | TAREAS.md y guía en docs/ |  | 260110042-hani | Por definir | En proceso | |
+| T01 | organizacion/asignaciones | TAREAS.md y guía en docs/ |  | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/1 |
 | T02 | estructura/base | Estructura base, .gitignore, index.html | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T03 | web/planteamiento | Título, objetivo y problemática | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T04 | web/metodologia | Metodología | Hanitzy | 260110042-hani | Por definir | Pendiente | |
