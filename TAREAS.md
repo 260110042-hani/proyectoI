@@ -1,0 +1,24 @@
+# Registro de tareas
+
+| ID | Rama | Tarea | Responsable | Usuario GitHub | Revisor | Estado | Enlace al PR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T01 | organizacion/asignaciones | TAREAS.md y guía en docs/ |  | 260110042-hani | Por definir | En proceso | |
+| T02 | estructura/base | Estructura base, .gitignore, index.html | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T03 | web/planteamiento | Título, objetivo y problemática | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T04 | web/metodologia | Metodología | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T05 | web/integrantes | Tabla de integrantes y fotos | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T06 | java/problema-1 | Código Java problema 1 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T07 | docs/problema-1 | README problema 1 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T08 | pruebas/problema-1 | Diez casos de prueba problema 1 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T09 | java/problema-2 | Código Java problema 2 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T10 | docs/problema-2 | README problema 2 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T11 | pruebas/problema-2 | Diez casos de prueba problema 2 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T12 | web/resultados | Análisis de resultados y conclusión | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T13 | web/estilos | css/estilos.css y revisión de enlaces | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T14 | docs/presentacion | Presentación de 12 minutos | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T15 | docs/portada-repo | README.md principal | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T16 | revision/final | Revisión final | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+
+URL de la web:
+Responsable de publicación:
+Turnos de exposición:
