@@ -5,7 +5,7 @@
 | T01 | organizacion/asignaciones | TAREAS.md y guía en docs/ |  | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/1 |
 | T02 | estructura/base | Estructura base, .gitignore, index.html | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/3|
 | T03 | web/planteamiento | Título, objetivo y problemática | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/5|
-| T04 | web/metodologia | Metodología | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T04 | web/metodologia | Metodología | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/7|
 | T05 | web/integrantes | Tabla de integrantes y fotos | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T06 | java/problema-1 | Código Java problema 1 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T07 | docs/problema-1 | README problema 1 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
