@@ -1,4 +1,5 @@
 # Registro de tareas
+Página publicada: https://260110042-hani.github.io/proyectoI/
 
 | ID | Rama | Tarea | Responsable | Usuario GitHub | Revisor | Estado | Enlace al PR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6,7 +7,7 @@
 | T02 | estructura/base | Estructura base, .gitignore, index.html | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/3|
 | T03 | web/planteamiento | Título, objetivo y problemática | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/5|
 | T04 | web/metodologia | Metodología | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/7|
-a| T05 | web/integrantes | Tabla de integrantes y fotos | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/9 |
+| T05 | web/integrantes | Tabla de integrantes y fotos | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/9 |
 | T06 | java/problema-1 | Código Java problema 1 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/11 |
 | T07 | docs/problema-1 | README problema 1 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/13 |
 | T08 | pruebas/problema-1 | Diez casos de prueba problema 1 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/15 |
