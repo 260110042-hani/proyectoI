@@ -21,10 +21,13 @@
 
 
 URL de la web: https://260110042-hani.github.io/proyectoI/
-Responsable de publicación: Hanitzy Avecias Jimenez
+
+Responsable de publicación: Hanitzy Avecias Jiménez
+
 Distribución de turnos de exposición (12 min totales):
-Portada, Modelo 6D y Descripción del problema (2 min) — Hanitzy
-Definición y Diseño de la solución / Diagramas ISO 5807 (2.5 min) — Saúl
-Desarrollo del Módulo Geométrico-Vectorial (Problema1.java) y pruebas (2.5 min) — Leonardo
-Desarrollo del Módulo Lógico-Financiero (Problema2.java) y pruebas (2.5 min) — Uzziel
-Documentación, resultados, conclusiones y página en GitHub Pages (2.5 min) — Owen
+
+- Portada, Modelo 6D y Descripción del problema (2 min) - Hanitzy
+- Definición y Diseño de la solución / Diagramas ISO 5807 (2.5 min) - Saúl
+- Desarrollo del Módulo Geométrico-Vectorial (Problema1.java) y pruebas (2.5 min) - Leonardo
+- Desarrollo del Módulo Lógico-Financiero (Problema2.java) y pruebas (2.5 min) - Uzziel
+- Documentación, resultados, conclusiones y página en GitHub Pages (2.5 min) - Owen
