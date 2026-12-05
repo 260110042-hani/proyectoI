@@ -57,9 +57,27 @@
     </section>
     <section id="resultados">
     <h2>Análisis de resultados</h2>
+    <h3>Problema 1: cálculo geométrico-vectorial</h3>
+    <p>Se ejecutaron diez casos de prueba con puntos positivos, negativos, decimales y valores grandes. En todos los casos el resultado del programa coincidió con el cálculo hecho a mano para los incrementos y la magnitud del vector.</p>
+
+    <h3>Problema 2: evaluador de impuestos</h3>
+    <p>Se ejecutaron diez casos que cubren las tres tasas (0 %, 8 % y 16 %), costos decimales, un costo muy grande y un valor inválido en una condición. El programa asignó la tasa correcta en todos los casos y los importes coincidieron con los cálculos manuales.</p>
+
+    <h3>Dificultades encontradas</h3>
+    <p>Las principales dificultades fueron manejar números negativos y decimales extensos, evitar la división entre cero al calcular la pendiente y validar que las condiciones lógicas solo aceptaran 0 y 1.</p>
+
+    <h3>Limitaciones</h3>
+    <ul>
+        <li>El cálculo vectorial solo funciona con puntos en dos dimensiones.</li>
+        <li>Cuando Δx es cero no se puede calcular la pendiente y el programa lo indica.</li>
+        <li>El evaluador de impuestos solo maneja dos condiciones lógicas y tres tasas fijas.</li>
+        <li>Si se ingresan datos en un formato distinto al esperado, el programa puede no funcionar correctamente.</li>
+    </ul>
     </section>
     <section id="conclusion">
     <h2>Conclusión</h2>
+    <p>Se cumplió el objetivo de automatizar el cálculo de incrementos y magnitud de vectores y la asignación de tasas de impuesto mediante operadores lógicos. Las veinte pruebas realizadas, diez por problema, coincidieron con los cálculos manuales, lo que respalda que los programas funcionan correctamente dentro de las reglas establecidas.</p>
+    <p>Además, trabajar con Git y GitHub, con ramas y Pull Requests, ayudó a organizar el desarrollo y a dejar registro de cada avance.</p>
     </section>
 </main>
 </body>
