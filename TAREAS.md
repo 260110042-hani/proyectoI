@@ -1,5 +1,4 @@
 # Registro de tareas
-Página publicada: https://260110042-hani.github.io/proyectoI/
 
 | ID | Rama | Tarea | Responsable | Usuario GitHub | Revisor | Estado | Enlace al PR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,6 +19,7 @@ Página publicada: https://260110042-hani.github.io/proyectoI/
 | T15 | docs/portada-repo | README.md principal | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T16 | revision/final | Revisión final | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 
-URL de la web:
-Responsable de publicación:
-Turnos de exposición:
+
+URL de la web: https://260110042-hani.github.io/proyectoI/
+Responsable de publicación: Hanitzy Avecias Jimenez
+Turnos de exposición: Hanitzy Avecias Jimenez expone todas las secciones.
