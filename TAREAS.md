@@ -17,7 +17,7 @@
 | T13 | web/estilos | css/estilos.css y revisión de enlaces | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/25|
 | T14 | docs/presentacion | Presentación de 12 minutos | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/30 |
 | T15 | docs/portada-repo | README.md principal | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/33|
-| T16 | revision/final | Revisión final | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T16 | revision/final | Revisión final | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/36 |
 
 
 URL de la web: https://260110042-hani.github.io/proyectoI/
