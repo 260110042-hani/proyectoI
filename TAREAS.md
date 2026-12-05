@@ -2,7 +2,7 @@
 
 | ID | Rama | Tarea | Responsable | Usuario GitHub | Revisor | Estado | Enlace al PR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T01 | organizacion/asignaciones | TAREAS.md y guía en docs/ | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/1 |
+| T01 | organizacion/asignaciones | TAREAS.md y guía en docs/ | Hanitzys | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/1 |
 | T02 | estructura/base | Estructura base, .gitignore, index.html | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/3|
 | T03 | web/planteamiento | Título, objetivo y problemática | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/5|
 | T04 | web/metodologia | Metodología | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/7|
@@ -15,7 +15,7 @@
 | T11 | pruebas/problema-2 | Diez casos de prueba problema 2 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/21 |
 | T12 | web/resultados | Análisis de resultados y conclusión | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/23 |
 | T13 | web/estilos | css/estilos.css y revisión de enlaces | Hanitzy | 260110042-hani | Por definir | Integrada | https://github.com/260110042-hani/proyectoI/pull/25|
-| T14 | docs/presentacion | Presentación de 12 minutos | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T14 | docs/presentacion | Presentación de 12 minutos | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/30 |
 | T15 | docs/portada-repo | README.md principal | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T16 | revision/final | Revisión final | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 
