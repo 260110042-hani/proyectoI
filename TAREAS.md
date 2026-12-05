@@ -11,7 +11,7 @@ a| T05 | web/integrantes | Tabla de integrantes y fotos | Hanitzy | 260110042-ha
 | T07 | docs/problema-1 | README problema 1 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/13 |
 | T08 | pruebas/problema-1 | Diez casos de prueba problema 1 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/15 |
 | T09 | java/problema-2 | Código Java problema 2 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/17 |
-| T10 | docs/problema-2 | README problema 2 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
+| T10 | docs/problema-2 | README problema 2 | Hanitzy | 260110042-hani | Por definir | Integrada |https://github.com/260110042-hani/proyectoI/pull/19 |
 | T11 | pruebas/problema-2 | Diez casos de prueba problema 2 | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T12 | web/resultados | Análisis de resultados y conclusión | Hanitzy | 260110042-hani | Por definir | Pendiente | |
 | T13 | web/estilos | css/estilos.css y revisión de enlaces | Hanitzy | 260110042-hani | Por definir | Pendiente | |
